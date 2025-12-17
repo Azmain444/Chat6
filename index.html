@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="usernameOverlay" class="overlay">
+  <div class="card">
+    <h3>Enter Username</h3>
+    <input id="usernameInput" placeholder="Your name">
+    <button id="saveUsername">Continue</button>
+  </div>
+</div>
+
+<div class="chat">
+  <div class="top">
+    <div>
+      <b id="chatTitle">🌍 Global Chat</b><br>
+      <small>Made by Azmain</small>
+    </div>
+    <div>
+      <span id="onlineCount">0 online</span>
+      <button id="backBtn" style="display:none;">⬅</button>
+    </div>
+  </div>
+
+  <div class="search">
+    <input id="searchUser" placeholder="Search user to private chat">
+    <div id="searchResults"></div>
+  </div>
+
+  <div id="messages"></div>
+  <div id="typing"></div>
+
+  <div class="input">
+    <input id="msgInput" placeholder="Type message...">
+    <button id="sendBtn">Send</button>
+  </div>
+
+  <div class="footer">Made by Azmain</div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
